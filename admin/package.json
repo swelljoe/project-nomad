@@ -58,11 +58,11 @@
     "prettier": "^3.5.3",
     "ts-node-maintained": "^10.9.5",
     "typescript": "~5.8.3",
-    "vite": "^6.4.1"
+    "vite": "^6.4.3"
   },
   "dependencies": {
     "@adonisjs/auth": "^9.4.0",
-    "@adonisjs/core": "^6.18.0",
+    "@adonisjs/core": "^7.3.4",
     "@adonisjs/cors": "^2.2.1",
     "@adonisjs/inertia": "^3.1.1",
     "@adonisjs/lucid": "^21.8.2",
@@ -90,13 +90,13 @@
     "@vinejs/vine": "^3.0.1",
     "@vitejs/plugin-react": "^4.6.0",
     "autoprefixer": "^10.4.21",
-    "axios": "^1.13.5",
+    "axios": "^1.18.1",
     "better-sqlite3": "^12.1.1",
-    "bullmq": "^5.65.1",
+    "bullmq": "^5.79.2",
     "cheerio": "^1.2.0",
-    "dockerode": "^4.0.7",
+    "dockerode": "^5.0.1",
     "edge.js": "^6.2.1",
-    "fast-xml-parser": "^5.5.6",
+    "fast-xml-parser": "^5.7.0",
     "fuse.js": "^7.1.0",
     "luxon": "^3.6.1",
     "maplibre-gl": "^4.7.1",
@@ -106,7 +106,7 @@
     "pdf2pic": "^3.2.0",
     "pino-pretty": "^13.0.0",
     "pmtiles": "^4.3.0",
-    "postcss": "^8.5.6",
+    "postcss": "^8.5.16",
     "react": "^19.1.0",
     "react-adonis-transmit": "^1.0.1",
     "react-dom": "^19.1.0",
@@ -116,12 +116,12 @@
     "remark-gfm": "^4.0.1",
     "sharp": "^0.34.5",
     "stopword": "^3.1.5",
-    "systeminformation": "^5.31.0",
+    "systeminformation": "^5.31.6",
     "tailwindcss": "^4.1.10",
-    "tar": "^7.5.11",
+    "tar": "^7.5.19",
     "tesseract.js": "^7.0.0",
     "url-join": "^5.0.0",
-    "yaml": "^2.8.0"
+    "yaml": "^2.9.0"
   },
   "hotHook": {
     "boundaries": [
